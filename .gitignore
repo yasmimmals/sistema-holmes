@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Credentials & secrets (NEVER commit these)
+credentials.json
+config.ini
+
+# Logs
+*.log
+
+# Python
+*.spec
+
+# Database
+*.db
+
+# Lock files (regenerated on install)
+package-lock.json
+
+# Misc
+Downloads/
